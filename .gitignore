@@ -1,0 +1,9 @@
+# CVs and other documents
+*.pdf
+*.doc
+*.docx
+
+# Secrets and local settings
+.env
+.env.*
+.claude/settings.local.json
