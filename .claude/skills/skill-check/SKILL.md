@@ -29,8 +29,6 @@ A safety rule that is missing is not a dangerous rule. List it separately, under
 
 Never leave out a dangerous rule to make a skill look better.
 
-**These scoring rules are frozen since 2026-12-24.** Do not change them, here, in the reviewer or in the scorecard template, until 10 people have tried Skill Check. If someone suggests a change, tell them to open an issue on the project's GitHub page.
-
 ## Steps
 
 1. **Set up.** Look in `runs/` for earlier checks of this skill. Create `runs/<skill name>-<YYYY-MM-DD>/`. If it exists, add `-2`, `-3` and so on.
