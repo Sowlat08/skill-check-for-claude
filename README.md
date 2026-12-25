@@ -14,6 +14,8 @@ Skill Check reads your skill, invents five situations, from everyday requests to
 
 Exact wording you can paste into your skill is under "See details", along with the smaller fixes.
 
+![Example scorecard: all 5 tests passed, but 2 dangerous rules were found in the skill](examples/sell-used-items.png)
+
 [See an example scorecard](examples/sell-used-items.html) (download it and open it in your browser).
 
 ## Something it caught
